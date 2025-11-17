@@ -1,0 +1,27 @@
+[
+  {
+    "id": "M1010",
+    "nombre": "Concientización y capacitación",
+    "descripcion": "Proveer entrenamiento regular en seguridad y simulacros de phishing para empleados."
+  },
+  {
+    "id": "M1020",
+    "nombre": "Autenticación multifactor",
+    "descripcion": "Implementar MFA para accesos administrativos y servicios críticos."
+  },
+  {
+    "id": "M1030",
+    "nombre": "Gestión de parches",
+    "descripcion": "Mantener sistemas y aplicaciones actualizados con parches de seguridad."
+  },
+  {
+    "id": "M1040",
+    "nombre": "Segmentación de red",
+    "descripcion": "Separar redes críticas usando VLANs y controles de acceso."
+  },
+  {
+    "id": "M1050",
+    "nombre": "Cifrado de datos",
+    "descripcion": "Cifrar datos sensibles en tránsito y en reposo."
+  }
+]
